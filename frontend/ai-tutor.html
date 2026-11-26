@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="V.I.P. Coaching Center AI Tutor — कक्षा के अनुसार आसान पढ़ाई।">
+  <title>AI Tutor | V.I.P. Coaching Center</title>
+  <link rel="stylesheet" href="/css/ai-tutor.css">
+</head>
+<body class="tutor-app">
+  <div class="tutor-layout">
+    <aside class="tutor-sidebar" id="tutorSidebar" aria-label="Chat history sidebar">
+      <a class="sidebar-brand" href="/" aria-label="V.I.P. Coaching Center homepage"><img src="/assets/logo.svg" alt="V.I.P. Coaching Center"></a>
+      <button class="new-chat-btn" id="newChat" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <span>नई चैट</span>
+      </button>
+      <div class="history-panel" id="historyPanel">
+        <div class="history-panel-top"><strong>आपकी चैट</strong><button class="icon-btn close-sidebar" id="closeHistory" type="button" aria-label="Sidebar बंद करें">×</button></div>
+        <ul id="historyList"></ul>
+        <p id="historyEmpty" class="history-empty" hidden>अभी कोई पुरानी चैट नहीं है।</p>
+      </div>
+      <div class="sidebar-bottom">
+        <button class="sidebar-text-btn" id="clearHistory" type="button">इतिहास साफ़ करें</button>
+        <a href="/" class="sidebar-home">← मुख्य वेबसाइट</a>
+      </div>
+    </aside>
+
+    <main class="tutor-main" id="mainContent">
+      <header class="main-header">
+        <button class="icon-btn sidebar-toggle" id="historyBtn" type="button" aria-label="Chat history खोलें" aria-expanded="false" aria-controls="tutorSidebar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <a class="mobile-brand" href="/" aria-label="मुख्य वेबसाइट"><img src="/assets/logo.svg" alt="V.I.P. Coaching Center"></a>
+        <span class="class-indicator" id="classIndicator" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V5.8A1.8 1.8 0 0 1 5.8 4H20v16H5.8A1.8 1.8 0 0 1 4 18.2Zm0-1.2h16M8 8h8M8 11h6"/></svg><span id="classLabel">कक्षा सेव नहीं है</span></span>
+        <div class="response-language-control">
+          <label class="response-language-label" for="responseLanguage">जवाब</label>
+          <select id="responseLanguage" aria-label="AI जवाब की भाषा">
+            <option value="Hindi">हिंदी</option>
+            <option value="English">English</option>
+            <option value="Hinglish">Hinglish</option>
+            <option value="Auto">अनुरोध अनुसार</option>
+          </select>
+        </div>
+        <a href="/" class="mobile-home">मुख्य वेबसाइट ↗</a>
+      </header>
+
+      <section class="chat-workspace" aria-label="AI Tutor chat">
+        <div class="chat-messages" id="chatMessages" aria-live="polite" aria-relevant="additions"></div>
+        <div class="composer-area">
+          <div class="attachment-status" id="imageStatus" role="status" aria-live="polite"></div>
+          <form id="chatForm" class="chat-form">
+            <label class="attach-btn" for="homeworkImage" aria-label="सवाल की तस्वीर जोड़ें" title="तस्वीर जोड़ें">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 12.5 6.8-6.8a3.2 3.2 0 0 1 4.5 4.5l-9.2 9.2a5 5 0 0 1-7.1-7.1l9-9"/></svg>
+            </label>
+            <input id="homeworkImage" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            <label class="sr-only" for="chatInput">अपना सवाल लिखें</label>
+            <textarea id="chatInput" rows="1" maxlength="2000" placeholder="कुछ भी पूछें… हिंदी, English या Hinglish में" required></textarea>
+            <button id="sendBtn" class="send-btn" type="submit" aria-label="संदेश भेजें">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+            </button>
+          </form>
+          <p class="age-note">V.I.P. Coaching Center · आपका दोस्ताना AI शिक्षक</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/js/ai-tutor.js?v=chat-response-ui-20261126" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+﻿{
+  "name": "vip-coaching-center-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "V.I.P. Coaching Center Sagidih website",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "check": "node --check backend/server.js && node --check frontend/js/app.js && node --check frontend/js/ai-tutor.js"
+  },
+  "engines": { "node": ">=18" }
+}

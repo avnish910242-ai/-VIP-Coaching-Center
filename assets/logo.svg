@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 142" role="img" aria-labelledby="title desc">
+  <title id="title">V.I.P. Coaching Center</title>
+  <desc id="desc">Navy and gold emblem with an open book and V.I.P. Coaching Center wordmark.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe66a"/><stop offset="1" stop-color="#e6ae00"/></linearGradient>
+  </defs>
+  <g transform="translate(8 8)">
+    <path d="M62 2 113 21v39c0 34-22 57-51 70C33 117 11 94 11 60V21L62 2Z" fill="#082d72"/>
+    <path d="M62 10 105 26v34c0 28-17 48-43 60C36 108 19 88 19 60V26l43-16Z" fill="none" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M32 46c11-4 20-1 30 7 10-8 19-11 30-7v34c-11-4-20-1-30 7-10-8-19-11-30-7V46Z" fill="#fff" stroke="#dce8ff" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M62 53v34M39 55c6-1 11 0 16 3m-16 8c6-1 11 0 16 3m14-11c5-3 10-4 16-3m-16 14c5-3 10-4 16-3" fill="none" stroke="#1250b2" stroke-width="2" stroke-linecap="round"/>
+    <path d="m62 23 2.4 5 5.5.8-4 3.9.9 5.5-4.8-2.6-4.8 2.6.9-5.5-4-3.9 5.5-.8L62 23Z" fill="url(#gold)"/>
+  </g>
+  <text x="145" y="68" fill="#082d72" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1">V.I.P.</text>
+  <text x="148" y="99" fill="#1250b2" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2.2">COACHING CENTER</text>
+  <path d="M148 111h195" stroke="#e6ae00" stroke-width="3" stroke-linecap="round"/>
+  <text x="352" y="117" fill="#586983" font-family="Arial, sans-serif" font-size="14" font-weight="600">सागीडीह</text>
+</svg>
