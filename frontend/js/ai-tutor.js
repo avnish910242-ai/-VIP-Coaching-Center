@@ -38,6 +38,18 @@
   let activeSpeechButton = null;
   let speechGeneration = 0;
   const messageBox = byId('chatMessages');
+  const syncTutorViewport = () => {
+    const height = window.visualViewport?.height || window.innerHeight;
+    document.documentElement.style.setProperty('--tutor-viewport-height', `${Math.round(height)}px`);
+  };
+  syncTutorViewport();
+  window.addEventListener('resize', syncTutorViewport, { passive: true });
+  window.visualViewport?.addEventListener('resize', syncTutorViewport, { passive: true });
+
+  function syncMessageAlignment() {
+    messageBox.classList.toggle('is-short', messageBox.scrollHeight <= messageBox.clientHeight + 1);
+  }
+  if ('ResizeObserver' in window) new ResizeObserver(syncMessageAlignment).observe(messageBox);
 
   function newTutorSessionId() {
     if (crypto.randomUUID) return crypto.randomUUID();
@@ -319,6 +331,7 @@
       if (assistantActions) addAnswerActions(bubble, text);
     } else bubble.textContent = text;
     messageBox.appendChild(bubble);
+    syncMessageAlignment();
     messageBox.scrollTop = messageBox.scrollHeight;
     if (persist && ['user', 'assistant', 'system'].includes(role)) {
       transcript.push({ role, content: text });

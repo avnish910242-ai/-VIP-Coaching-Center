@@ -1,4 +1,4 @@
-const CACHE_NAME = 'vip-coaching-static-v1';
+const CACHE_NAME = 'vip-coaching-static-v2';
 const CORE_FILES = [
   '/',
   '/index.html',
